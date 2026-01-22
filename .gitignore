@@ -1,0 +1,39 @@
+# Compiled executables
+*.exe
+*.zip
+
+# PDF files (too large for git)
+*.pdf
+
+# Logs
+logs
+*.log
+
+# Pre-filled forms (output directory)
+PreFilledForms/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+.shortcuts_created.flag
+
+# Distribution files
+*_Distribution*.zip

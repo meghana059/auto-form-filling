@@ -1,0 +1,49 @@
+{
+  "IA": {
+    "IA_NAME": "V2 Financial Services",
+    "IA_ADDRESS": "123 Financial Plaza",
+    "IA_CITY": "Chicago",
+    "IA_STATE": "IL",
+    "IA_ZIP": "60601",
+    "IA_PHONE": "312-555-0123",
+    "IA_FAX": "312-555-0124",
+    "IA_EMAIL": "info@v2financial.com",
+    "IA_WEBSITE": "www.v2financial.com",
+    "IA_EIN": "12-3456789",
+    "IA_ENTITY_TYPE": "LLC",
+    "IA_FISCAL_YEAR_END": "12-31",
+    "IA_STATE_OF_INCORPORATION": "Illinois",
+    "IA_BUSINESS_TYPE": "Financial Services",
+    "IA_INDUSTRY": "Investment Advisory",
+    "IA_SIZE": "Small Business",
+    "IA_ANNUAL_REVENUE": "Under $1M",
+    "IA_NUMBER_OF_EMPLOYEES": "5-10",
+    "IA_YEARS_IN_BUSINESS": "5-10",
+    "IA_OWNERSHIP_STRUCTURE": "LLC"
+  },
+  "CRA_Section_9_10_Defaults": {
+    "section_9": {
+      "instruction_one": "tradingAndDisbursement",
+      "instruction_two": "",
+      "instruction_three": "true"
+    },
+    "section_10": {
+      "proxy_voting": {
+        "account_holder": "true",
+        "ia": "true",
+        "none_copies": "1"
+      },
+      "corporate_reorg": {
+        "account_holder": "true",
+        "ia": "true",
+        "none_copies": "1"
+      },
+      "interim_mailings": {
+        "account_holder": "1"
+      },
+      "objection": {
+        "yes": "yes"
+      }
+    }
+  }
+}
